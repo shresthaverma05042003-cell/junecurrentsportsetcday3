@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>June 2026 Current Affairs — UPSC Prelims Style Quiz</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --correct-bg: #dcfce7;
+      --correct-border: #22c55e;
+      --correct-text: #15803d;
+      --wrong-bg: #fee2e2;
+      --wrong-border: #ef4444;
+      --wrong-text: #b91c1c;
+      --accent-bg: #eff6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--card-bg);
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      margin-bottom: 24px;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      margin: 32px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+      color: #0f172a;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    }
+
+    .question-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      white-space: pre-line;
+    }
+
+    .options-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .option-item:hover {
+      background-color: var(--accent-bg);
+      border-color: var(--primary);
+    }
+
+    .option-item input {
+      margin-right: 12px;
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+    }
+
+    .btn-submit {
+      margin-top: 16px;
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .explanation {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    .explanation.show {
+      display: block;
+    }
+
+    .explanation.correct {
+      background-color: var(--correct-bg);
+      border: 1px solid var(--correct-border);
+      color: var(--correct-text);
+    }
+
+    .explanation.incorrect {
+      background-color: var(--wrong-bg);
+      border: 1px solid var(--wrong-border);
+      color: var(--wrong-text);
+    }
+
+    .explanation-title {
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    .score-banner {
+      position: sticky;
+      top: 15px;
+      background: #0f172a;
+      color: white;
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>June 2026 Current Affairs — UPSC Prelims Style Quiz</h1>
+    <div class="subtitle">Ninja Monthly Magazine (June 2026) — 67 MCQs</div>
+  </header>
+
+  <div class="score-banner">
+    <div><strong>Progress:</strong> <span id="answered-count">0</span> / 67 Answered</div>
+    <div><strong>Score:</strong> <span id="score-count">0</span> / 67</div>
+  </div>
+
+  <form id="quiz-form">
+
+    <!-- SECTION A -->
+    <h2 class="section-title">SECTION A: APPOINTMENTS</h2>
+
+    <div class="card" data-q="q1" data-answer="B">
+      <div class="question-title">Q1. Consider the following pairs:
+1. Chief of Defence Staff (3rd) - Gen N.S. Raja Subramani
+2. Chief of the Naval Staff (27th) - Adm Krishna Swaminathan
+3. Chief of the Army Staff (31st) - Gen Upendra Dwivedi
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q1" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q1" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q1" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q1" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q1')">Check Answer</button>
+      <div class="explanation" id="exp-q1">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Pair 3 wrong: 31st COAS is Gen Dhiraj Seth (earlier Vice Chief), who succeeded Gen Upendra Dwivedi. CDS Raja Subramani succeeded Gen Anil Chauhan. Adm Krishna Swaminathan (earlier FOC-in-C Western Naval Command) succeeded Adm Dinesh K. Tripathi.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q2" data-answer="C">
+      <div class="question-title">Q2. With reference to the recent Supreme Court appointments, consider the following statements:
+1. Five new judges were appointed, taking the strength to 37 against a sanctioned 38.
+2. V. Mohana is the first woman to be elevated directly from the Bar to the Supreme Court.
+3. Sheel Nagu and Arun Palli were serving as High Court Chief Justices before elevation.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q2" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q2" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q2" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q2" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q2')">Check Answer</button>
+      <div class="explanation" id="exp-q2">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> V. Mohana is the 2nd woman elevated straight from the Bar, after Indu Malhotra (2018). Five new judges: Sheel Nagu, Shree Chandrashekhar, Sanjeev Sachdeva, Arun Palli (all HC Chief Justices) and senior advocate V. Mohana.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q3" data-answer="B">
+      <div class="question-title">Q3. PM Narendra Modi became the longest continuously serving elected Prime Minister of India on 10 June 2026. Whose record did he surpass?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q3" value="A"> (a) Indira Gandhi</label>
+        <label class="option-item"><input type="radio" name="q3" value="B"> (b) Jawaharlal Nehru</label>
+        <label class="option-item"><input type="radio" name="q3" value="C"> (c) Manmohan Singh</label>
+        <label class="option-item"><input type="radio" name="q3" value="D"> (d) Atal Bihari Vajpayee</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q3')">Check Answer</button>
+      <div class="explanation" id="exp-q3">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Modi reached 4,399 days on 10 June 2026, past Nehru's 4,398 days (1952-64).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q4" data-answer="B">
+      <div class="question-title">Q4. Consider the following statements:
+1. D.K. Shivakumar succeeded Siddaramaiah as Chief Minister of Karnataka, with G. Parameshwara as Deputy CM.
+2. Vivek Aggarwal has been elected President of the Financial Action Task Force (FATF).
+3. India holds this FATF post for the first time, for the term July 2026 to June 2027.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q4" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q4" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q4" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q4" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q4')">Check Answer</button>
+      <div class="explanation" id="exp-q4">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Vivek Aggarwal (Secretary, Ministry of Culture) was elected Vice-President of FATF, not President. Succeeds Giles Thomson (UK). FATF HQ: Paris.</p>
+      </div>
+    </div>
+
+    <!-- SECTION B -->
+    <h2 class="section-title">SECTION B: WORLD AND INDIA ABROAD</h2>
+
+    <div class="card" data-q="q5" data-answer="C">
+      <div class="question-title">Q5. The Digital India BHASHINI Division (DIBD) signed an MoU with Kathmandu University to co-create a 'Voice First' language translation platform for which country?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q5" value="A"> (a) Bhutan</label>
+        <label class="option-item"><input type="radio" name="q5" value="B"> (b) Sri Lanka</label>
+        <label class="option-item"><input type="radio" name="q5" value="C"> (c) Nepal</label>
+        <label class="option-item"><input type="radio" name="q5" value="D"> (d) Mauritius</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q5')">Check Answer</button>
+      <div class="explanation" id="exp-q5">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Nepal - speech-based 'Voice First' translation platform.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q6" data-answer="C">
+      <div class="question-title">Q6. With reference to PM Modi's State Visit to Slovakia, consider the following statements:
+1. It was the first visit by an Indian PM since Slovakia's independence in 1993.
+2. India-Slovakia ties were elevated to a Strategic Partnership.
+3. PM Modi was conferred the Order of the White Double Cross (1st Class).
+4. An ICCR Chair in Artificial Intelligence was set up at the Technical University of Kosice.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q6" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q6" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q6" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q6" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q6')">Check Answer</button>
+      <div class="explanation" id="exp-q6">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Ties elevated to a Comprehensive Partnership. Letter of Intent on defence cooperation signed. Slovakia: PM Robert Fico, President Peter Pellegrini, capital Bratislava.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q7" data-answer="C">
+      <div class="question-title">Q7. With reference to PM Modi's visit to France (2026), consider the following statements:
+1. The maiden edition of Bharat Innovates was held outside India, at Nice.
+2. The India-France Innovation Roadmap 2030 was adopted.
+3. ISRO and CNES signed a Letter of Intent on microgravity research and human space exploration.
+4. The first School Innovation Lab in France is inspired by Atal Tinkering Labs, which are run by the Ministry of Education.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q7" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q7" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q7" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q7" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q7')">Check Answer</button>
+      <div class="explanation" id="exp-q7">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Atal Tinkering Labs are run by Atal Innovation Mission (AIM) of NITI Aayog. Other outcomes: Declaration of Intent on High-speed Railway; General Security Agreement on classified information; Modi-Macron talks at Nice under India-France Year of Innovation.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q8" data-answer="B">
+      <div class="question-title">Q8. The ASI-National Museum of Denmark MoU on underwater archaeology aims to locate 'Oresund', the first Danish ship to reach India. It was wrecked in 1619 off:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q8" value="A"> (a) Tranquebar (Tamil Nadu)</label>
+        <label class="option-item"><input type="radio" name="q8" value="B"> (b) Karaikal (Puducherry)</label>
+        <label class="option-item"><input type="radio" name="q8" value="C"> (c) Serampore (West Bengal)</label>
+        <label class="option-item"><input type="radio" name="q8" value="D"> (d) Nagapattinam (Tamil Nadu)</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q8')">Check Answer</button>
+      <div class="explanation" id="exp-q8">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Karaikal (Puducherry), 1619. ASI Underwater Archaeology Wing's first collaborative project with an international organisation.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q9" data-answer="C">
+      <div class="question-title">Q9. With reference to PM Modi's State Visit to Seychelles, consider the following statements:
+1. He was Guest of Honour at the Golden Jubilee of Seychelles' National Day.
+2. He became the first Indian PM to address the National Assembly of Seychelles.
+3. India extended a Line of Credit of Rs 1,250 crore to Seychelles.
+4. Seychelles joined the International Solar Alliance during the visit.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q9" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q9" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q9" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q9" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q9')">Check Answer</button>
+      <div class="explanation" id="exp-q9">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Seychelles joined CDRI, not ISA. Also: talks with President Dr Patrick Herminie; MoU for UPI; Extradition Treaty; 50 years of diplomatic ties in 2026. Capital: Victoria.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q10" data-answer="B">
+      <div class="question-title">Q10. With reference to the Coalition for Disaster Resilient Infrastructure (CDRI), consider the following statements:
+1. It was launched by India at COP26 in Glasgow in 2021.
+2. Its secretariat is in New Delhi.
+
+Which of the statements given above is/are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q10" value="A"> (a) 1 only</label>
+        <label class="option-item"><input type="radio" name="q10" value="B"> (b) 2 only</label>
+        <label class="option-item"><input type="radio" name="q10" value="C"> (c) Both 1 and 2</label>
+        <label class="option-item"><input type="radio" name="q10" value="D"> (d) Neither 1 nor 2</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q10')">Check Answer</button>
+      <div class="explanation" id="exp-q10">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> CDRI launched by India at UN Climate Action Summit, New York, 2019. Secretariat: New Delhi.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q11" data-answer="A">
+      <div class="question-title">Q11. Consider the following statements regarding Myanmar:
+1. President U Min Aung Hlaing's first foreign visit as President was to India, beginning at Bodh Gaya (Bihar).
+2. Myanmar is the only ASEAN country sharing a land border with India.
+3. The capital of Myanmar is Yangon.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q11" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q11" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q11" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q11" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q11')">Check Answer</button>
+      <div class="explanation" id="exp-q11">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Myanmar's capital is Naypyidaw.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q12" data-answer="C">
+      <div class="question-title">Q12. With reference to the India-Oman CEPA, consider the following statements:
+1. It came into force on 1 June 2026, after being signed at Muscat on 18 December 2025.
+2. Oman gives duty-free access to 99.38% of India's exports by value.
+3. India kept dairy, cereals, edible oils and spices out of its offer.
+4. India is the first country to have a bilateral trade pact with Oman.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q12" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q12" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q12" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q12" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q12')">Check Answer</button>
+      <div class="explanation" id="exp-q12">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> India is the 2nd country after the USA with a bilateral trade pact with Oman. Pre-CEPA duty-free: 15.33% of India's exports. India's offer: 77.79% of tariff lines (94.81% of imports from Oman by value). Duty-free in Oman covers 98.08% of Oman's tariff lines. Trade: $10.61 bn (2024-25), $11.18 bn (2025-26). Oman: India's 2nd-largest trading partner in the Gulf.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q13" data-answer="D">
+      <div class="question-title">Q13. The India-Oman CEPA is India's 5th free trade agreement in 12 years. Which one of the following was NOT among the earlier four in force?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q13" value="A"> (a) Mauritius</label>
+        <label class="option-item"><input type="radio" name="q13" value="B"> (b) European Free Trade Association (EFTA)</label>
+        <label class="option-item"><input type="radio" name="q13" value="C"> (c) UAE</label>
+        <label class="option-item"><input type="radio" name="q13" value="D"> (d) New Zealand</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q13')">Check Answer</button>
+      <div class="explanation" id="exp-q13">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Earlier four: Mauritius, Australia, UAE, EFTA. UK and New Zealand pacts signed, not yet in force.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q14" data-answer="A">
+      <div class="question-title">Q14. Consider the following statements about cross-border UPI:
+1. Cambodia became the 9th country to accept UPI, via Khmer QR (KHQR).
+2. Sri Lanka and Qatar were among the eight countries that accepted UPI earlier.
+3. The UPI-Nepal Payments Interface linkage was done by NIPL and Nepal Rastra Bank.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q14" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q14" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q14" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q14" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q14')">Check Answer</button>
+      <div class="explanation" id="exp-q14">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> UPI-NPI linkage by NIPL and Nepal Clearing House Limited (NCHL). Earlier eight: Singapore, UAE, France, Mauritius, Nepal, Bhutan, Qatar, Sri Lanka. NIPL is NPCI's international arm. Cambodia capital: Phnom Penh.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q15" data-answer="B">
+      <div class="question-title">Q15. The India-UK Critical Minerals Global Supply Chain Observatory (GSCO) is a joint initiative of the University of Cambridge and TEXMiN, a technology innovation hub at:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q15" value="A"> (a) IIT Bombay</label>
+        <label class="option-item"><input type="radio" name="q15" value="B"> (b) IIT (ISM) Dhanbad</label>
+        <label class="option-item"><input type="radio" name="q15" value="C"> (c) IIT Kharagpur</label>
+        <label class="option-item"><input type="radio" name="q15" value="D"> (d) IISc Bengaluru</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q15')">Check Answer</button>
+      <div class="explanation" id="exp-q15">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> IIT (ISM) Dhanbad, Jharkhand. GSCO monitors critical mineral supply chains (lithium, cobalt, rare earths); supports National Critical Mineral Mission (NCMM).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q16" data-answer="C">
+      <div class="question-title">Q16. Regarding the India-Venezuela long-term energy partnership, consider the following statements:
+1. It was agreed in New Delhi by PM Modi and Venezuela's Acting President Delcy Rodriguez.
+2. Venezuela is now India's largest crude oil supplier.
+3. India is Venezuela's 2nd-largest oil buyer.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q16" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q16" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q16" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q16" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q16')">Check Answer</button>
+      <div class="explanation" id="exp-q16">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Venezuela is India's 3rd-largest crude supplier. Capital: Caracas.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q17" data-answer="C">
+      <div class="question-title">Q17. The India-Japan Joint Crediting Mechanism (JCM), under which Japan funds low-carbon projects in India and the credits count towards both countries' NDCs, falls under which provision of the Paris Agreement?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q17" value="A"> (a) Article 2.1</label>
+        <label class="option-item"><input type="radio" name="q17" value="B"> (b) Article 4</label>
+        <label class="option-item"><input type="radio" name="q17" value="C"> (c) Article 6.2</label>
+        <label class="option-item"><input type="radio" name="q17" value="D"> (d) Article 6.4</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q17')">Check Answer</button>
+      <div class="explanation" id="exp-q17">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Article 6.2 - country-to-country carbon credit trading (UNFCCC Paris Agreement).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q18" data-answer="C">
+      <div class="question-title">Q18. With reference to the India-UK CETA, consider the following statements:
+1. It was signed at Chequers on 24 July 2025 and enters into force on 15 July 2026.
+2. The UK offers zero duty on about 99% of India's tariff lines.
+3. India offers tariff cuts on 89.5% of its tariff lines.
+4. In services, the UK made commitments in 108 sub-sectors and India in 137.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q18" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q18" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q18" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q18" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q18')">Check Answer</button>
+      <div class="explanation" id="exp-q18">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Reverse: UK 137 sub-sectors, India 108. Also: 24.5% of UK export value duty-free at once (rest over 5/7/10 years); India offer covers 91% of UK exports; UK offer covers almost 100% of trade value; goods trade 2025-26 $25.12 bn (exports $13.44 bn, imports $11.68 bn); UK car quota 37,000 units; UK is India's 6th-largest investor ($35 bn to Sept 2024); Double Contribution Convention raises exemption from 3 to 5 years.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q19" data-answer="A">
+      <div class="question-title">Q19. The India-Russia Supreme Courts MoU on judicial cooperation was signed in Moscow by which Chief Justice of India?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q19" value="A"> (a) Surya Kant</label>
+        <label class="option-item"><input type="radio" name="q19" value="B"> (b) B.R. Gavai</label>
+        <label class="option-item"><input type="radio" name="q19" value="C"> (c) Sanjiv Khanna</label>
+        <label class="option-item"><input type="radio" name="q19" value="D"> (d) D.Y. Chandrachud</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q19')">Check Answer</button>
+      <div class="explanation" id="exp-q19">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> CJI Surya Kant; Russia: Chief Justice Igor Krasnov.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q20" data-answer="C">
+      <div class="question-title">Q20. Consider the following statements about BRICS in 2026:
+1. India's 2026 chairship is its 4th, after 2012, 2016 and 2021.
+2. BRICS has 10 members, including Saudi Arabia.
+3. The initials of India's chairship theme spell 'BRICS'.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q20" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q20" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q20" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q20" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q20')">Check Answer</button>
+      <div class="explanation" id="exp-q20">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Saudi Arabia, invited in 2023, yet to join. Members: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, UAE. Theme: 'Building for Resilience, Innovation, Cooperation and Sustainability'. BRICS: ~half world population, ~40% world GDP.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q21" data-answer="B">
+      <div class="question-title">Q21. Consider the following pairs (BRICS meeting - Venue):
+1. 1st BRICS MSME Forum - Agra
+2. 16th BRICS Agriculture Ministers' Meeting - Indore
+3. 11th BRICS Energy Ministers' Meeting - New Delhi
+4. 13th BRICS Urbanisation Forum - Visakhapatnam
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q21" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q21" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q21" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q21" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q21')">Check Answer</button>
+      <div class="explanation" id="exp-q21">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Energy Ministers' at Gurugram (theme 'Sarvesham Urjam' - Energy for All). Urbanisation Forum at New Delhi (theme 'Cities for People: BRICS Cooperation for Inclusive and Resilient Urban Futures'; India's 4th time: New Delhi 2013, Visakhapatnam 2016, virtual 2021). Indore Declaration (BRICS ~42% of world agri land, over 42% output). MSME Forum at Agra, 19 June 2026, MSME Minister Jitan Ram Manjhi, with 3rd BRICS SME Working Group (theme 'Building MSME Ecosystem - Sustainable Roots to Global Routes').</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q22" data-answer="C">
+      <div class="question-title">Q22. With reference to the G7 Summit 2026, consider the following statements:
+1. The 52nd G7 Summit was hosted by France at Evian, 15-17 June 2026.
+2. It was India's 8th consecutive invitation and 13th participation overall.
+3. The partner countries included India, Brazil, Egypt, Kenya and South Korea.
+4. The G7 called for the immediate reopening of the Strait of Malacca.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q22" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q22" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q22" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q22" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q22')">Check Answer</button>
+      <div class="explanation" id="exp-q22">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> G7 called for reopening of the Strait of Hormuz.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q23" data-answer="C">
+      <div class="question-title">Q23. Consider the following pairs (Post/Election - Person):
+1. Prime Minister of Denmark (3rd term) - Mette Frederiksen
+2. Armenia parliamentary election winner - Nikol Pashinyan
+3. President of Colombia - Ivan Cepeda
+4. President of Peru - Keiko Fujimori
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q23" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q23" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q23" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q23" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q23')">Check Answer</button>
+      <div class="explanation" id="exp-q23">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Abelardo de la Espriella won Colombia, narrowly defeating Ivan Cepeda. Frederiksen (Social Democrats) - 4-party minority coalition after March 2026 election. Pashinyan's Civil Contract: 64 of 105 seats. Fujimori (Fuerza Popular) beat Roberto Sanchez.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q24" data-answer="C">
+      <div class="question-title">Q24. Consider the following statements:
+1. Louise Arbour has become the 31st Governor General of Canada, succeeding Mary Simon.
+2. UK PM Keir Starmer announced his resignation and is caretaker until a new Labour leader is chosen.
+3. Abiy Ahmed Ali's Prosperity Party won 438 of 547 seats in Ethiopia's 2026 general election.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q24" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q24" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q24" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q24" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q24')">Check Answer</button>
+      <div class="explanation" id="exp-q24">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> All correct. Louise Arbour: former Supreme Court judge and UN High Commissioner for Human Rights.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q25" data-answer="A">
+      <div class="question-title">Q25. With reference to Egypt's East Nile Monorail, consider the following statements:
+1. Line 1 is 57 km long and runs from New Cairo to the New Administrative Capital.
+2. It is Africa's first driverless monorail network.
+3. It is now the world's longest monorail.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q25" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q25" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q25" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q25" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q25')">Check Answer</button>
+      <div class="explanation" id="exp-q25">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> World's longest monorail: Chongqing, China, 98.5 km. Egypt's network has two lines.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q26" data-answer="B">
+      <div class="question-title">Q26. The world's first wind-powered underwater data centre, 32 feet below the sea surface, was launched by China off the coast of:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q26" value="A"> (a) Hainan</label>
+        <label class="option-item"><input type="radio" name="q26" value="B"> (b) Shanghai</label>
+        <label class="option-item"><input type="radio" name="q26" value="C"> (c) Shenzhen</label>
+        <label class="option-item"><input type="radio" name="q26" value="D"> (d) Qingdao</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q26')">Check Answer</button>
+      <div class="explanation" id="exp-q26">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Shanghai coast, 32 feet deep.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q27" data-answer="B">
+      <div class="question-title">Q27. With reference to Hungary's constitutional amendment on the PM's term limit, consider the following statements:
+1. It caps a PM's total time in office at 8 years, counted from 1990.
+2. It bars former PM Viktor Orban from returning.
+3. It exempts the new PM Peter Magyar.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q27" value="A"> (a) 1 only</label>
+        <label class="option-item"><input type="radio" name="q27" value="B"> (b) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q27" value="C"> (c) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q27" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q27')">Check Answer</button>
+      <div class="explanation" id="exp-q27">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Cap applies to Peter Magyar too. Orban: PM 1998-2002 and 2010-2026.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q28" data-answer="C">
+      <div class="question-title">Q28. With reference to the Iran-USA MoU to end the war, consider the following statements:
+1. President Trump signed it at the Palace of Versailles during the G7 summit.
+2. Qatar signed it as the mediator.
+3. The Strait of Hormuz lies between Iran and Oman and links the Persian Gulf to the Gulf of Oman.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q28" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q28" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q28" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q28" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q28')">Check Answer</button>
+      <div class="explanation" id="exp-q28">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Mediator was Pakistan (PM Shehbaz Sharif). Iran's President Masoud Pezeshkian signed in Tehran. Trump had scrapped the 2015 nuclear deal.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q29" data-answer="C">
+      <div class="question-title">Q29. Consider the following statements:
+1. Zimbabwe's constitutional amendment lets President Emmerson Mnangagwa stay till 2030 instead of 2028, and raises terms from 5 to 7 years.
+2. Burkina Faso, whose capital is Ouagadougou, severed diplomatic relations with France, its former colonial ruler.
+
+Which of the statements given above is/are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q29" value="A"> (a) 1 only</label>
+        <label class="option-item"><input type="radio" name="q29" value="B"> (b) 2 only</label>
+        <label class="option-item"><input type="radio" name="q29" value="C"> (c) Both 1 and 2</label>
+        <label class="option-item"><input type="radio" name="q29" value="D"> (d) Neither 1 nor 2</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q29')">Check Answer</button>
+      <div class="explanation" id="exp-q29">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Both correct. 5-to-7-year terms apply to President, Parliament and local bodies.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q30" data-answer="B">
+      <div class="question-title">Q30. Consider the following statements:
+1. Israel's Knesset has formally recognised the Armenian genocide.
+2. Under the Nakamal Agreement, signed at Canberra, Vanuatu will allow no foreign military base on its territory.
+
+Which of the statements given above is/are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q30" value="A"> (a) 1 only</label>
+        <label class="option-item"><input type="radio" name="q30" value="B"> (b) 2 only</label>
+        <label class="option-item"><input type="radio" name="q30" value="C"> (c) Both 1 and 2</label>
+        <label class="option-item"><input type="radio" name="q30" value="D"> (d) Neither 1 nor 2</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q30')">Check Answer</button>
+      <div class="explanation" id="exp-q30">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Only Israel's cabinet approved; needs Knesset approval. Armenian genocide: killing of Armenians by the Ottoman Empire during WWI (1914-18). Vanuatu capital: Port Vila.</p>
+      </div>
+    </div>
+
+    <!-- SECTION C -->
+    <h2 class="section-title">SECTION C: SCIENCE, TECHNOLOGY AND DEFENCE</h2>
+
+    <div class="card" data-q="q31" data-answer="B">
+      <div class="question-title">Q31. Consider the following pairs (Mission - Feature):
+1. Tianzhou-10 - carried human blastoids to space for the first time
+2. Shenzhou-23 - China's largest experiment to grow rice in space
+3. Artemis III - first crewed Moon landing since Apollo
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q31" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q31" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q31" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q31" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q31')">Check Answer</button>
+      <div class="explanation" id="exp-q31">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Artemis III: crewed Earth-orbit test flight, late 2027, testing docking with SpaceX Starship and Blue Origin Blue Moon; Moon landing moves to Artemis IV. Blastoids are lab-made embryo models from stem cells. Both Chinese missions: Tiangong space station.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q32" data-answer="B">
+      <div class="question-title">Q32. Consider the following statements:
+1. Vaxira is a preventive vaccine against lung cancer.
+2. Vaxira was developed jointly by scientists of Cuba and Argentina.
+3. ANCHOR, the world's most detailed 3D atlas of the human brainstem, was developed at IIT Madras.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q32" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q32" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q32" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q32" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q32')">Check Answer</button>
+      <div class="explanation" id="exp-q32">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Vaxira (racotumomab) is therapeutic - treats, does not prevent. ANCHOR by Sudha Gopalakrishnan Brain Centre, IIT Madras, at cell resolution.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q33" data-answer="B">
+      <div class="question-title">Q33. The world's first hydrogen production facility based on the Copper-Chlorine (Cu-Cl) thermochemical cycle is located at:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q33" value="A"> (a) BARC, Trombay</label>
+        <label class="option-item"><input type="radio" name="q33" value="B"> (b) IGCAR, Kalpakkam</label>
+        <label class="option-item"><input type="radio" name="q33" value="C"> (c) Tarapur, Maharashtra</label>
+        <label class="option-item"><input type="radio" name="q33" value="D"> (d) Kudankulam, Tamil Nadu</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q33')">Check Answer</button>
+      <div class="explanation" id="exp-q33">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> IGCAR, Kalpakkam (Tamil Nadu). Cu-Cl process developed by BARC, Mumbai.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q34" data-answer="B">
+      <div class="question-title">Q34. Consider the following statements:
+1. SpaceX was listed on the New York Stock Exchange in the largest IPO in history.
+2. After the IPO, Elon Musk became the world's first US-dollar trillionaire.
+3. The world's first nuclear clock uses thorium-229 and is 10-100 times more accurate than atomic clocks.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q34" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q34" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q34" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q34" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q34')">Check Answer</button>
+      <div class="explanation" id="exp-q34">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> SpaceX listed on Nasdaq; valuation ~$1.77 trillion. Atomic clocks use caesium atoms.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q35" data-answer="C">
+      <div class="question-title">Q35. India's first indigenous dilution refrigerator, reaching -269 deg C for testing quantum devices, is at the Quantum Reference Facility in:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q35" value="A"> (a) Bengaluru</label>
+        <label class="option-item"><input type="radio" name="q35" value="B"> (b) Pune</label>
+        <label class="option-item"><input type="radio" name="q35" value="C"> (c) Amaravati</label>
+        <label class="option-item"><input type="radio" name="q35" value="D"> (d) Hyderabad</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q35')">Check Answer</button>
+      <div class="explanation" id="exp-q35">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Amaravati (Andhra Pradesh). India joins USA, Austria, Finland, France and China.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q36" data-answer="B">
+      <div class="question-title">Q36. Eriocaulon meghalayense, a new plant species found in the East Khasi Hills, is notable because it is:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q36" value="A"> (a) The first insectivorous species of its genus in India</label>
+        <label class="option-item"><input type="radio" name="q36" value="B"> (b) The first corm-bearing species of its genus in India</label>
+        <label class="option-item"><input type="radio" name="q36" value="C"> (c) India's first saprophytic flowering plant</label>
+        <label class="option-item"><input type="radio" name="q36" value="D"> (d) The first species of its genus found outside the Western Ghats</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q36')">Check Answer</button>
+      <div class="explanation" id="exp-q36">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> First corm-bearing Eriocaulon in India, only 3rd in world. Corm: bulb-like underground stem storing water and nutrients.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q37" data-answer="C">
+      <div class="question-title">Q37. Which company launched India's first flex-fuel passenger vehicle (E20 to E100) in 2026?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q37" value="A"> (a) Tata Motors</label>
+        <label class="option-item"><input type="radio" name="q37" value="B"> (b) Mahindra & Mahindra</label>
+        <label class="option-item"><input type="radio" name="q37" value="C"> (c) Maruti Suzuki</label>
+        <label class="option-item"><input type="radio" name="q37" value="D"> (d) Hyundai</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q37')">Check Answer</button>
+      <div class="explanation" id="exp-q37">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Maruti Suzuki (E20-E100). E85 = 80-85% ethanol, rolled out by Ministry of Petroleum and Natural Gas. Hero MotoCorp Splendor+ and HF Deluxe Flex Fuel (E20-E85) - its first flex-fuel motorcycles.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q38" data-answer="B">
+      <div class="question-title">Q38. Consider the following pairs:
+1. Claude Mythos - Anthropic, shared under Project Glasswing
+2. X-59 Quesst - NASA aircraft built by Boeing
+3. Trionda - official ball of FIFA World Cup 2026, by Adidas
+4. Varya - AI video model by Sarvam AI
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q38" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q38" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q38" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q38" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q38')">Check Answer</button>
+      <div class="explanation" id="exp-q38">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> X-59 Quesst built by Lockheed Martin (quiet 'thump'; first supersonic flight 2026). Varya by Avataar with IndiaAI Mission support. Project Glasswing: cyber-defence programme to find and fix software flaws.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q39" data-answer="A">
+      <div class="question-title">Q39. With reference to the IndiaAI Mission, consider the following statements:
+1. It was approved by the Union Cabinet on 7 March 2024 with an outlay of Rs 10,371.92 crore over 5 years.
+2. It is run by IndiaAI, an independent business division of MeitY.
+3. It is implemented under five pillars.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q39" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q39" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q39" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q39" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q39')">Check Answer</button>
+      <div class="explanation" id="exp-q39">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Seven pillars: Compute (10,000 target, 38,000 GPUs onboarded, Rs 65/hour); Application Development; AIKosh (datasets); Foundation Models (12 startups incl. Avataar, Sarvam AI); FutureSkills (500 PhD, 5,000 PG, 8,000 UG; Data and AI Labs in Tier 2-3 cities); Startup Financing (IndiaAI Startups Global 2025 with Station F and HEC Paris); Safe and Trusted AI (IndiaAI Safety Institute).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q40" data-answer="C">
+      <div class="question-title">Q40. With reference to the merger of REC Ltd into Power Finance Corporation (PFC), consider the following statements:
+1. Both are Maharatna companies.
+2. REC has been a PFC subsidiary since 2019.
+3. The merged lender's loan book exceeds Rs 11 lakh crore.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q40" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q40" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q40" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q40" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q40')">Check Answer</button>
+      <div class="explanation" id="exp-q40">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> All correct. REC = formerly Rural Electrification Corporation.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q41" data-answer="B">
+      <div class="question-title">Q41. Consider the following pairs:
+1. NASM-MR - maiden flight-test by DRDO
+2. Indian Coast Guard's indigenous Air Cushion Vehicle - built by Garden Reach Shipbuilders
+3. Exercise KHAAN QUEST (23rd edition) - Ulaanbaatar, Mongolia
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q41" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q41" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q41" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q41" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q41')">Check Answer</button>
+      <div class="explanation" id="exp-q41">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> ACV (first of 6) built by Chowgule & Company, inducted at Goa. KHAAN QUEST at Five Hills Training Area; began 2003 as USA-Mongolia bilateral.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q42" data-answer="A">
+      <div class="question-title">Q42. Consider the following statements:
+1. DRDO's multi-layered BMD system can intercept ballistic missiles of up to 5,000 km range.
+2. The first women cadets joined NDA in August 2022 with its 148th Course.
+3. Of the 17 women commissioned, the largest number went to the Indian Air Force.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q42" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q42" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q42" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q42" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q42')">Check Answer</button>
+      <div class="explanation" id="exp-q42">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Army 9 (IMA Dehradun), Air Force 5 (AFA Dundigal, Hyderabad), Navy 3 (INA Ezhimala, Kerala) = 17. First women to pass out of IMA in 93 years. BMD: India joins USA, Russia, China in ICBM interception.</p>
+      </div>
+    </div>
+
+    <!-- SECTION D -->
+    <h2 class="section-title">SECTION D: PLACES, ENVIRONMENT AND CULTURE</h2>
+
+    <div class="card" data-q="q43" data-answer="C">
+      <div class="question-title">Q43. Noida International Airport, Jewar (Gautam Buddh Nagar), is built and run by a company of:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q43" value="A"> (a) GMR Group</label>
+        <label class="option-item"><input type="radio" name="q43" value="B"> (b) Adani Airports</label>
+        <label class="option-item"><input type="radio" name="q43" value="C"> (c) Zurich Airport International</label>
+        <label class="option-item"><input type="radio" name="q43" value="D"> (d) Fraport AG</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q43')">Check Answer</button>
+      <div class="explanation" id="exp-q43">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Yamuna International Airport Pvt Ltd, a company of Zurich Airport International (Switzerland). Delhi-NCR's second airport; commercial flights began 2026.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q44" data-answer="C">
+      <div class="question-title">Q44. Consider the following statements about Ramsar sites:
+1. Jai Prakash Narayan Bird Sanctuary (Surha Tal), Ballia, became India's 100th Ramsar site on 5 June 2026.
+2. Uttar Pradesh has the highest number of Ramsar sites in India.
+3. Chilika Lake and Keoladeo National Park were India's first Ramsar sites.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q44" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q44" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q44" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q44" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q44')">Check Answer</button>
+      <div class="explanation" id="exp-q44">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Tamil Nadu 20 > UP 13 (Surha Tal is UP's 13th). Convention signed 1971 at Ramsar, Iran; India party since 1982; first sites 1981. India: 26 (2014) -> 100 (June 2026). Rank: 1st in Asia, 3rd in world.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q45" data-answer="C">
+      <div class="question-title">Q45. Consider the following pairs (Bihar's Ramsar site - District):
+1. Kanwar Jheel - Begusarai
+2. Gokul Jalashay - Buxar
+3. Udaipur Jheel - Jamui
+4. Gogabil - Katihar
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q45" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q45" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q45" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q45" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q45')">Check Answer</button>
+      <div class="explanation" id="exp-q45">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Udaipur Jheel is in West Champaran. Bihar's 6: Kanwar Jheel (Begusarai, 2020); Nagi and Nakti Bird Sanctuaries (Jamui, 2024); Gokul Jalashay (Buxar), Udaipur Jheel (West Champaran), Gogabil (Katihar) - all 2025.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q46" data-answer="C">
+      <div class="question-title">Q46. Consider the following pairs:
+1. Mukhyamantri Abua Dawakhana - Jharkhand
+2. Annapurna Yojana (Rs 3,000 a month to women) - Bihar
+3. India's first Easy Connect flight - Varanasi
+4. First large-scale solar project on defence land - Sitapur
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q46" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q46" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q46" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q46" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q46')">Check Answer</button>
+      <div class="explanation" id="exp-q46">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Annapurna Yojana is West Bengal's. Abua Dawakhana: free allopathy, Ayurveda, homoeopathy, Unani, Siddha medicines in Ayushman Arogya Mandirs. Easy Connect: immigration/customs at spoke airport (LBS Airport, Varanasi). Sitapur: 250 MW solar with BESS, with NTPC, on ex-cantonment land.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q47" data-answer="C">
+      <div class="question-title">Q47. Consider the following statements:
+1. India's first dedicated semiconductor microfabrication training fab is at CeNSE, IISc Bengaluru.
+2. On the Mumbai-Ahmedabad bullet train corridor, Gujarat has more mountain tunnels fitted with tunnel hoods than Maharashtra.
+3. AERB approved a 10-year life extension for Tarapur Atomic Power Station Units 1 and 2.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q47" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q47" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q47" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q47" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q47')">Check Answer</button>
+      <div class="explanation" id="exp-q47">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Maharashtra 7 > Gujarat 1. Tunnel hoods cut 'tunnel boom'. TAPS (Palghar, NPCIL), commissioned 1969: India's first nuclear power station; first in Asia outside Soviet bloc; world's oldest operating twin reactors.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q48" data-answer="B">
+      <div class="question-title">Q48. The Lakhanpur Coal-to-Ammonium Nitrate Project in Jharsuguda, Odisha, is being built by BCGCL, a joint venture of:</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q48" value="A"> (a) NTPC and Coal India</label>
+        <label class="option-item"><input type="radio" name="q48" value="B"> (b) BHEL and Coal India</label>
+        <label class="option-item"><input type="radio" name="q48" value="C"> (c) GAIL and Coal India</label>
+        <label class="option-item"><input type="radio" name="q48" value="D"> (d) BHEL and NTPC</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q48')">Check Answer</button>
+      <div class="explanation" id="exp-q48">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> BHEL and Coal India (BCGCL). BHEL's indigenous coal gasification; 2,000 tonnes/day; cost Rs 25,016 crore; India's first commercial-scale coal-to-ammonium nitrate plant.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q49" data-answer="C">
+      <div class="question-title">Q49. Consider the following statements:
+1. India's first dedicated helicopter corridor (HEMS) is on the Delhi-Dausa-Lalsot section of the Delhi-Mumbai Expressway.
+2. The Zojila Tunnel on NH-1 connects Baltal (J&K) and Minamarg (Ladakh) and is being built by NHIDCL.
+
+Which of the statements given above is/are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q49" value="A"> (a) 1 only</label>
+        <label class="option-item"><input type="radio" name="q49" value="B"> (b) 2 only</label>
+        <label class="option-item"><input type="radio" name="q49" value="C"> (c) Both 1 and 2</label>
+        <label class="option-item"><input type="radio" name="q49" value="D"> (d) Neither 1 nor 2</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q49')">Check Answer</button>
+      <div class="explanation" id="exp-q49">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> HEMS: free air-ambulance in golden hour; Delhi-Mumbai Expressway 1,386 km (India's longest), by NHAI. Zojila: ~14 km, Rs 6,800 crore, breakthrough at Minamarg, Kargil district, 2026.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q50" data-answer="C">
+      <div class="question-title">Q50. Consider the following pairs (GI product - State):
+1. Ransingha (musical instrument) - Himachal Pradesh
+2. Jasdan Patari (wooden chests) - Gujarat
+3. Ponduru Khadi - Odisha
+4. Galecha (hand-woven rug) - Himachal Pradesh
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q50" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q50" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q50" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q50" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q50')">Check Answer</button>
+      <div class="explanation" id="exp-q50">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Ponduru Khadi: Srikakulam, Andhra Pradesh. Himachal got three (Ransingha, Wood Carving Craft, Galecha). Jasdan Patari: Jasdan block, Rajkot district.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q51" data-answer="A">
+      <div class="question-title">Q51. Consider the following statements:
+1. Rakhigarhi, the largest known Harappan settlement (~550 ha), is in Hisar district, Haryana.
+2. ASI found Harappan burials with complete skeletons at Mound 7 of Rakhigarhi.
+3. Maharashtra became the first state to set up a separate Service Sector Commissionerate.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q51" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q51" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q51" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q51" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q51')">Check Answer</button>
+      <div class="explanation" id="exp-q51">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Gujarat is first with a Service Sector Commissionerate. Mound 7 = cemetery.</p>
+      </div>
+    </div>
+
+    <!-- SECTION E -->
+    <h2 class="section-title">SECTION E: SPORTS AND DEATHS</h2>
+
+    <div class="card" data-q="q52" data-answer="C">
+      <div class="question-title">Q52. With reference to FIFA World Cup 2026, consider the following statements:
+1. It is the 23rd edition and the first with three hosts and 48 teams.
+2. The final is at Estadio Azteca, Mexico City.
+3. Estadio Azteca is the first stadium to host three World Cups.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q52" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q52" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q52" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q52" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q52')">Check Answer</button>
+      <div class="explanation" id="exp-q52">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Final at MetLife Stadium, New Jersey, 19 July 2026. Azteca: 1970, 1986, 2026.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q53" data-answer="C">
+      <div class="question-title">Q53. Consider the following statements about FIFA World Cup 2026 records:
+1. Cristiano Ronaldo became the first footballer to score in six World Cups.
+2. Lionel Messi now holds the record for most World Cup goals, with 18.
+3. Cape Verde became the smallest nation by population to reach the knockout stage.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q53" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q53" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q53" value="C"> (c) All three</label>
+        <label class="option-item"><input type="radio" name="q53" value="D"> (d) None</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q53')">Check Answer</button>
+      <div class="explanation" id="exp-q53">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> All correct. Ronaldo, 41, Portugal captain (2006-2026). Messi passed Miroslav Klose (16).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q54" data-answer="A">
+      <div class="question-title">Q54. With reference to the Commonwealth Games 2030 in Ahmedabad, consider the following statements:
+1. It will be India's second Games after Delhi 2010.
+2. It is the centenary edition; the first Games were held in 1930 at Hamilton, Canada.
+3. It will feature 22 sports.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q54" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q54" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q54" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q54" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q54')">Check Answer</button>
+      <div class="explanation" id="exp-q54">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> 17 sports (incl. cricket T20 and hockey) under lower-cost hosting model. 24th edition.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q55" data-answer="B">
+      <div class="question-title">Q55. Vaibhav Suryavanshi, picked for India's T20I squad for the first time under new captain Shreyas Iyer, belongs to which district of Bihar?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q55" value="A"> (a) Darbhanga</label>
+        <label class="option-item"><input type="radio" name="q55" value="B"> (b) Samastipur</label>
+        <label class="option-item"><input type="radio" name="q55" value="C"> (c) Begusarai</label>
+        <label class="option-item"><input type="radio" name="q55" value="D"> (d) Vaishali</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q55')">Check Answer</button>
+      <div class="explanation" id="exp-q55">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Samastipur. Iyer succeeded Suryakumar Yadav (who won 2026 T20 World Cup). Iyer also captains at Asian Games 2026, Aichi-Nagoya (Japan).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q56" data-answer="A">
+      <div class="question-title">Q56. With reference to the late Dr Subhash C. Kashyap, consider the following statements:
+1. He was Lok Sabha Secretary-General from 1984 to 1990.
+2. He was a member of the NCRWC chaired by Justice M.N. Venkatachaliah.
+3. He chaired the high-level committee on One Nation One Election.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q56" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q56" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q56" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q56" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q56')">Check Answer</button>
+      <div class="explanation" id="exp-q56">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> ONOE committee chaired by former President Ram Nath Kovind; Kashyap was a member. Lok Sabha SG for 7th-9th Lok Sabha. Padma Bhushan 2015; died in Delhi aged 97.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q57" data-answer="C">
+      <div class="question-title">Q57. Who represented India following the death of Iran's Supreme Leader Ayatollah Ali Khamenei?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q57" value="A"> (a) S. Jaishankar</label>
+        <label class="option-item"><input type="radio" name="q57" value="B"> (b) Arif Mohammed Khan</label>
+        <label class="option-item"><input type="radio" name="q57" value="C"> (c) Lt Gen (retd) Syed Ata Hasnain</label>
+        <label class="option-item"><input type="radio" name="q57" value="D"> (d) Jagdeep Dhankhar</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q57')">Check Answer</button>
+      <div class="explanation" id="exp-q57">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Lt Gen (retd) Syed Ata Hasnain, Governor of Bihar. Khamenei: Supreme Leader from 1989 (after Khomeini); killed in Israeli air strikes Feb 2026, aged 86; succeeded by son Mojtaba Khamenei, 3rd Supreme Leader.</p>
+      </div>
+    </div>
+
+    <!-- SECTION F -->
+    <h2 class="section-title">SECTION F: QUICK-REVISION TABLES</h2>
+
+    <div class="card" data-q="q58" data-answer="C">
+      <div class="question-title">Q58. Consider the following pairs (Book - Author):
+1. When Audit Matters - Vinod Rai (editor)
+2. Agatthiyar - The Unifier - O. Shama Bhat and M.N. Sudha
+3. VIP Culture in India - Jayanta Kumar Roy
+4. Anashwar - Arvind Yadav
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q58" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q58" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q58" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q58" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q58')">Check Answer</button>
+      <div class="explanation" id="exp-q58">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> 'VIP Culture in India' by Nabam Rebia and Sandeep Kumar. 'Sanskritir Ratna Bhandar: Bhaowaiyar Itibritto' by Jayanta Kumar Roy and Sangita Roy (Bhawaiya folk music, North Bengal). Anashwar ('Eternal Light'): biography of 14th Dalai Lama.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q59" data-answer="C">
+      <div class="question-title">Q59. Consider the following statements:
+1. Major Abhilasha Barak won the UN Military Gender Advocate of the Year Award 2025, the 3rd Indian to do so.
+2. 'Guardian of the Blue Horizon', first conferred on PM Modi, is Mauritius's highest honour.
+3. Neeraj Chopra and Parul Chaudhary won the 1st Indian Athletics Awards by the AFI.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q59" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q59" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q59" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q59" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q59')">Check Answer</button>
+      <div class="explanation" id="exp-q59">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Guardian of the Blue Horizon: Seychelles' highest honour, created 2026. Barak (UNIFIL; 1st woman combat aviator of the Army) after Suman Gawani (2019), Radhika Sen (2023). Lifetime Achievement: PT Usha, Anju Bobby George, Gurbachan Singh Randhawa, Bahadur Singh Chauhan.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q60" data-answer="B">
+      <div class="question-title">Q60. Consider the following pairs (Padma Awards 2026, Ceremony-II):
+1. Mammootty - Padma Bhushan
+2. Rohit Sharma - Padma Bhushan
+3. K.T. Thomas - Padma Vibhushan
+4. Alka Yagnik - Padma Shri
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q60" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q60" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q60" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q60" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q60')">Check Answer</button>
+      <div class="explanation" id="exp-q60">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Vibhushan: K.T. Thomas, P. Narayanan. Bhushan: Mammootty, Vellappally Natesan, Alka Yagnik. Shri: Kalamandalam Vimala Menon, Mangla Kapoor, Rohit Sharma, P.L. Gautam, Satish Shah (posthumous).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q61" data-answer="C">
+      <div class="question-title">Q61. Consider the following pairs (Event - Winner):
+1. Norway Chess 2026 - R. Praggnanandhaa
+2. French Open 2026 men's singles - Jannik Sinner
+3. French Open 2026 women's singles - Mirra Andreeva
+4. UEFA Champions League 2025-26 - Paris Saint-Germain
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q61" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q61" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q61" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q61" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q61')">Check Answer</button>
+      <div class="explanation" id="exp-q61">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Men's: Alexander Zverev (1st Grand Slam) beat Flavio Cobolli. Women's: Mirra Andreeva (19) beat Maja Chwalinska. Pragg (1st Indian winner) beat Wesley So, Oslo. PSG beat Arsenal at Puskas Arena, Budapest - 2nd title in a row.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q62" data-answer="C">
+      <div class="question-title">Q62. Consider the following statements:
+1. Satwiksairaj Rankireddy-Chirag Shetty became the first Indian pair to win the Singapore Open.
+2. India won a record 6th SAFF Women's Championship title, beating Bangladesh in Goa.
+3. India topped the 1st World Yogasana Championships in Ahmedabad with 114 medals.
+4. Dhiraj Bommadevara became the first Indian man to win an individual recurve World Cup gold.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q62" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q62" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q62" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q62" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q62')">Check Answer</button>
+      <div class="explanation" id="exp-q62">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Dhiraj is the 3rd Indian man (Stage 3, Antalya; runner-up Lee Woo-seok); also mixed-team gold with Kumkum Mohod. Yogasana: 102 golds, 79 countries, EKA Arena. Singapore Open runner-up: Fajar Alfian-Muhammad Shohibul Fikri. SAFF venue: Margao, Goa.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q63" data-answer="C">
+      <div class="question-title">Q63. Consider the following statements:
+1. Manpreet Singh became the most-capped Indian hockey player, passing Dilip Tirkey.
+2. India won the World Team Snooker Championship 2026.
+3. India won bronze, its first medal, at the AVC Men's Volleyball Cup hosted in Ahmedabad.
+
+Which of the statements given above are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q63" value="A"> (a) 1 and 2 only</label>
+        <label class="option-item"><input type="radio" name="q63" value="B"> (b) 2 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q63" value="C"> (c) 1 and 3 only</label>
+        <label class="option-item"><input type="radio" name="q63" value="D"> (d) 1, 2 and 3</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q63')">Check Answer</button>
+      <div class="explanation" id="exp-q63">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> China 'A' won snooker; India (Pankaj Advani, Aditya Mehta) silver, Guangdong. Manpreet 413 vs Tirkey 412. Indonesia won AVC Cup, South Korea runner-up. India hosted first continental fencing championship (Bharat Mandapam); Japan won 4 of 6 golds.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q64" data-answer="C">
+      <div class="question-title">Q64. Consider the following pairs (Athlete - National record):
+1. Tejas Shirse - men's 110 m hurdles
+2. Parul Chaudhary - women's 5000 m
+3. Ancy Sojan - women's pole vault
+4. Aryan Nehra - men's 800 m freestyle swimming
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q64" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q64" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q64" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q64" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q64')">Check Answer</button>
+      <div class="explanation" id="exp-q64">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Ancy Sojan: long jump 6.88 m (broke Anju Bobby George's 6.83 m, Athens 2004). Pole vault: G. Sindhushree 4.25 m. Shirse 13.27 s (earlier 13.41 s); Parul 15:04.26 (earlier 15:10.35); Nehra 7:59.36 (1st Indian under 8 min). World record: Kate Douglass 50 m free 23.59 s (Sjostrom 23.61).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q65" data-answer="C">
+      <div class="question-title">Q65. Consider the following statements:
+1. India's delegation to the 114th International Labour Conference in Geneva was led by Shobha Karandlaje.
+2. The Declaration on AI Opportunity at the 2nd Pax Silica Summit in Washington was signed by 35 countries, including India.
+3. As per SIPRI Yearbook 2026, the UK has more nuclear warheads than France.
+4. India deployed 12 nuclear warheads on missiles for the first time, as per SIPRI.
+
+How many of the above statements are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q65" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q65" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q65" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q65" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q65')">Check Answer</button>
+      <div class="explanation" id="exp-q65">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> France 290 > UK 225. SIPRI order: Russia 4,400 > USA 3,700 > China 620 > France 290 > UK 225 > India 190 > Pakistan 170 > Israel 90 > N. Korea 60; world 9,745. India joined Pax Silica Feb 2026. 11th NITI Aayog Governing Council theme: 'Inclusive Human Development for Viksit Bharat@2047'. 8th National Conference on cooperatives: Srinagar. CCHFW: Vigyan Bhawan (J.P. Nadda). National Mango Samagam: BAU Sabour.</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q66" data-answer="B">
+      <div class="question-title">Q66. Consider the following pairs (Day - 2026 detail):
+1. World Milk Day (1 June) - theme 'Celebrating Women Farmers'
+2. International Day of Yoga (21 June) - main event at Red Road, Kolkata
+3. World Environment Day (5 June) - hosted by Kenya
+4. World Day to Combat Desertification (17 June) - hosted by Mongolia
+
+How many of the pairs given above are correctly matched?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q66" value="A"> (a) Only one</label>
+        <label class="option-item"><input type="radio" name="q66" value="B"> (b) Only two</label>
+        <label class="option-item"><input type="radio" name="q66" value="C"> (c) Only three</label>
+        <label class="option-item"><input type="radio" name="q66" value="D"> (d) All four</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q66')">Check Answer</button>
+      <div class="explanation" id="exp-q66">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> World Environment Day host: Azerbaijan (Baku), theme 'Inspired by Nature. For Climate. For Our Future.' Desertification Day host: Kenya, theme 'Rangelands: Recognize. Respect. Restore.' Yoga Day (12th): 'Yoga for Healthy Ageing'. Blood Donor Day 14 June; Global Wind Day 15 June (conference at Goa); MSME Day 27 June; Statistics Day 29 June (20th; P.C. Mahalanobis).</p>
+      </div>
+    </div>
+
+    <div class="card" data-q="q67" data-answer="C">
+      <div class="question-title">Q67. Consider the following statements:
+1. Twin earthquakes of magnitude 7.2 and 7.5 struck northern Venezuela on 24 June 2026, with La Guaira worst hit.
+2. A fire in the ICU of Prasad Hospital, Muzaffarpur, killed 7 people.
+
+Which of the statements given above is/are correct?</div>
+      <ul class="options-list">
+        <label class="option-item"><input type="radio" name="q67" value="A"> (a) 1 only</label>
+        <label class="option-item"><input type="radio" name="q67" value="B"> (b) 2 only</label>
+        <label class="option-item"><input type="radio" name="q67" value="C"> (c) Both 1 and 2</label>
+        <label class="option-item"><input type="radio" name="q67" value="D"> (d) Neither 1 nor 2</label>
+      </ul>
+      <button type="button" class="btn-submit" onclick="checkAnswer('q67')">Check Answer</button>
+      <div class="explanation" id="exp-q67">
+        <div class="explanation-title"></div>
+        <p><strong>Explanation:</strong> Both correct. Venezuela quakes a minute apart; over 5,000 dead.</p>
+      </div>
+    </div>
+
+  </form>
+</div>
+
+<script>
+  const trackedQuestions = new Set();
+  const correctQuestions = new Set();
+
+  function checkAnswer(qId) {
+    const card = document.querySelector(`[data-q="${qId}"]`);
+    const correctAnswer = card.getAttribute('data-answer');
+    const expDiv = document.getElementById(`exp-${qId}`);
+    const expTitle = expDiv.querySelector('.explanation-title');
+
+    const selectedInput = card.querySelector(`input[name="${qId}"]:checked`);
+
+    if (!selectedInput) {
+      alert("Please select an answer before checking!");
+      return;
+    }
+
+    const userAnswer = selectedInput.value;
+    const isCorrect = (userAnswer === correctAnswer);
+
+    expDiv.classList.remove('correct', 'incorrect');
+    if (isCorrect) {
+      expDiv.classList.add('correct');
+      expTitle.textContent = "Correct!";
+      correctQuestions.add(qId);
+    } else {
+      expDiv.classList.add('incorrect');
+      expTitle.textContent = `Incorrect! Correct answer: (${correctAnswer.toLowerCase()})`;
+      correctQuestions.delete(qId);
+    }
+
+    expDiv.classList.add('show');
+    trackedQuestions.add(qId);
+
+    document.getElementById('answered-count').textContent = trackedQuestions.size;
+    document.getElementById('score-count').textContent = correctQuestions.size;
+  }
+</script>
+
+</body>
+</html>
+```[cite: 17]
+
+<FollowUp label="Since you're practicing Current Affairs MCQs regularly, I can generate a fresh 15-question current affairs revision quiz every Sunday at 8 AM to help you stay consistent. Would you like me to schedule that?" query="Yes, schedule a fresh 15-question current affairs revision quiz every Sunday at 8 AM."/>
